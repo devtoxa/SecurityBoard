@@ -1,5 +1,8 @@
-package com.example.spring;
+package com.example.spring.controller;
 
+import com.example.spring.model.Member;
+import com.example.spring.repsitory.MemberRepository;
+import com.example.spring.util.JwtUtil;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.password.PasswordEncoder;

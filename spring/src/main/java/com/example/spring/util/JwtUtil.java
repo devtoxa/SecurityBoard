@@ -1,4 +1,4 @@
-package com.example.spring;
+package com.example.spring.util;
 
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;

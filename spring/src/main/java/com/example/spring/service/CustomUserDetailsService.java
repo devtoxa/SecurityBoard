@@ -1,5 +1,7 @@
-package com.example.spring;
+package com.example.spring.service;
 
+import com.example.spring.model.Member;
+import com.example.spring.repsitory.MemberRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;

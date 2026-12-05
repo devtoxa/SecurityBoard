@@ -1,5 +1,6 @@
-package com.example.spring;
+package com.example.spring.config;
 
+import com.example.spring.filter.JwtFilter;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

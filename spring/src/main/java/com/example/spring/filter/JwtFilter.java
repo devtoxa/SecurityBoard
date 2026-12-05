@@ -1,5 +1,7 @@
-package com.example.spring;
+package com.example.spring.filter;
 
+import com.example.spring.util.JwtUtil;
+import com.example.spring.service.CustomUserDetailsService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
