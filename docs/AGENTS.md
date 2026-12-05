@@ -86,6 +86,7 @@ docs/
 | `diagrams/jwt-auth-flow.svg` | JWT 인증 시퀀스 | 예정 |
 | `diagrams/architecture.png` | 전체 프로젝트 구조 (블로그용) | 완료 |
 | `diagrams/tech-stack-card.png` | 1×4 테크 스택 카드 | 완료 |
+| `diagrams/folder-structure.png` | 폴더 구조 계층 트리 | 완료 |
 | `decisions/` | ADR 모음 | 예정 |
 
 ## 변경 이력
@@ -104,3 +105,4 @@ docs/
 | 2026-12-05 | 테크 스택 카드 흰 배경으로 변경, 연두색 강조 제거 |
 | 2026-12-05 | 프로젝트 구조 카드 4종(전체·Next·Spring·JWT) SVG·PNG 추가 |
 | 2026-12-05 | 4분할 카드 삭제, 블로그용 통합 구조 이미지(PNG)로 교체 |
+| 2026-12-05 | 폴더 구조 계층 트리 PNG 추가, 전체 이미지 바른히피 적용 |
